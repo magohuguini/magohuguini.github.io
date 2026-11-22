@@ -46,7 +46,7 @@ Las páginas legales originales eran plantillas sin completar. Esta copia recoge
 ## Antes de retirar el alojamiento anterior
 
 1. Confirmar que las cinco rutas funcionan en `https://magohuguini.github.io/`, que las fotografías cargan y que los canales de contacto están operativos.
-2. Revisar el servicio de correo. `contacto@magohuguini.com` necesita conservar el dominio y un buzón o servicio de correo. GitHub Pages no aloja ese buzón. Si se abandona el dominio, hace falta otra dirección y sustituirla en estas páginas.
+2. El correo de contacto es `tristris2011@gmail.com`, independiente del dominio y del alojamiento anterior. Tanto los enlaces de correo como los borradores que preparan los dos formularios utilizan esta dirección.
 3. Conservar una copia de seguridad de la web anterior y de los correos antes de cancelar servicios.
 4. Si se mantiene el dominio, configurar una redirección permanente de cada URL antigua a su equivalente nueva. Eso no requiere actualizar dos webs. Una redirección HTTPS necesita un proveedor que la sirva con certificado válido; DNS por sí solo no redirige URLs.
 5. Actualizar los enlaces de redes, perfiles, carteles y, si se utiliza, Google Search Console. El nuevo `sitemap.xml` ya utiliza el dominio de GitHub Pages.
