@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://magohuguini.github.io/</loc></url>
-  <url><loc>https://magohuguini.github.io/mi-historia/</loc></url>
-  <url><loc>https://magohuguini.github.io/contacta/</loc></url>
-  <url><loc>https://magohuguini.github.io/contacta/politica-de-privacidad/</loc></url>
-  <url><loc>https://magohuguini.github.io/contacta/aviso-legal/</loc></url>
+  <url><loc>https://www.magohuguini.com/</loc></url>
+  <url><loc>https://www.magohuguini.com/mi-historia/</loc></url>
+  <url><loc>https://www.magohuguini.com/contacta/</loc></url>
+  <url><loc>https://www.magohuguini.com/contacta/politica-de-privacidad/</loc></url>
+  <url><loc>https://www.magohuguini.com/contacta/aviso-legal/</loc></url>
+  <url><loc>https://www.magohuguini.com/en/</loc></url>
+  <url><loc>https://www.magohuguini.com/en/my-story/</loc></url>
+  <url><loc>https://www.magohuguini.com/en/contact/</loc></url>
+  <url><loc>https://www.magohuguini.com/en/privacy/</loc></url>
+  <url><loc>https://www.magohuguini.com/en/legal-notice/</loc></url>
 </urlset>
