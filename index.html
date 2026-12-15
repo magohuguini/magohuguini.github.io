@@ -23,10 +23,11 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/Poppins-latin_latin-ext-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site-bilingue.css">
-  <script src="/assets/site-envio.js" defer></script>
+  <script src="/assets/site-bilingue.js" defer></script>
   <link rel="alternate" hreflang="es" href="https://www.magohuguini.com/">
   <link rel="alternate" hreflang="en" href="https://www.magohuguini.com/en/">
   <link rel="alternate" hreflang="x-default" href="https://www.magohuguini.com/">
+  <link rel="stylesheet" href="/assets/site-confianza.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido principal</a>
@@ -67,7 +68,7 @@
           <img src="/assets/img/actuaciones/portada.webp" width="1600" height="936" alt="Hugo levanta los brazos mientras los invitados se ríen en un cumpleaños" decoding="async">
         </figure>
         <div class="v2-other-acts"><a class="button button-outline" href="#actuaciones">Otras actuaciones</a></div>
-        <a class="button" href="/contacta/">Reserva tu Espectáculo</a>
+        <a class="button" href="/contacta/">Contacta con Huguini</a>
       </div>
     </section>
     <div class="container stats" aria-label="La magia de Huguini en cifras">
@@ -113,30 +114,18 @@
   <a href="/assets/img/actuaciones/cuerva.webp" data-gallery="actuaciones" aria-label="Ampliar: Hugo hace magia con dos participantes en el mercadillo medieval de Cuerva"><img src="/assets/img/actuaciones/cuerva.webp" alt="Hugo hace magia con dos participantes en el mercadillo medieval de Cuerva" width="1206" height="1206" loading="lazy" decoding="async" style="object-position:50% 12%"></a>
 </div>
       <p>Magia que conecta contigo</p>
-      <a class="button button-light" href="/contacta/">Reserva tu Espectáculo</a>
     </section>
-    <!-- CONTACTO -->
-    <section class="section contact-section container" id="contacto">
-      <h2>Contacta con el Mago Huguini</h2>
-      <div class="contact-details">
-      <p>Teléfono/WhatsApp: <a href="tel:+34608349395">608 34 93 95</a></p>
-      <p>Correo electrónico: <a href="mailto:contacto@magohuguini.com">contacto@magohuguini.com</a></p>
-      <p>Zona: Madrid y alrededores.</p>
-      <div class="button-row"><a class="button" href="https://wa.me/34608349395" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a><a class="button button-outline" href="tel:+34608349395">Llamar</a></div>
-    </div>
-      <form class="contact-form" data-direct-contact action="https://formsubmit.co/contacto@magohuguini.com" method="post">
-        <input type="hidden" name="_url" value="https://www.magohuguini.com/">
-        <input type="hidden" name="_subject" value="Nueva consulta desde magohuguini.com">
-        <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
-        <p>Dime la fecha, la localidad y qué celebráis. Te responderé al correo que indiques.</p>
-        <div class="field"><label for="home-name">Nombre *</label><input id="home-name" name="name" type="text" maxlength="80" autocomplete="name" required></div>
-        <div class="field"><label for="home-email">Correo electrónico *</label><input id="home-email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
-        <div class="field"><label for="home-message">Mensaje *</label><textarea id="home-message" name="message" rows="6" maxlength="1400" placeholder="Fecha, localidad y tipo de celebración" required></textarea></div>
-        <p class="field-help">Usaré tus datos para responder. <a href="/contacta/politica-de-privacidad/">Información sobre privacidad</a>.</p>
-        <p class="field-help">* Campos obligatorios.</p>
-        <button class="button form-submit" type="submit">Enviar</button>
-        <p class="contact-result" data-send-status role="status" hidden></p>
-      </form>
+    <section class="section container trusted-section" id="han-confiado" aria-labelledby="trusted-title">
+      <h2 id="trusted-title">Han confiado en Huguini</h2>
+      <ul class="trusted-grid">
+        <li><div class="trusted-logo"><img src="https://www.diputoledo.es/imagenes/aytos/cuerva/45055010.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Ayuntamiento de Cuerva</strong><span>Toledo</span></li>
+        <li><div class="trusted-logo"><img src="https://navahermosa.es/wp-content/uploads/2021/11/ESCUDO.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Ayuntamiento de Navahermosa</strong><span>Toledo</span></li>
+        <li><div class="trusted-logo"><img src="https://onboarding.melia.com/landings/images/logos/sol-transparent.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Hotel Sol Sancti Petri</strong><span>Cádiz</span></li>
+        <li><div class="trusted-logo"><img src="https://onboarding.melia.com/landings/images/logos/sol-transparent.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Hotel Sol Lanzarote</strong><span>Lanzarote</span></li>
+        <li><div class="trusted-logo"><img src="https://www.hoteljaimeprimero.com/wp-content/uploads/2020/03/logo-Hotel-Jaime-I-Club.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Hotel Jaime I</strong><span>Salou</span></li>
+        <li><div class="trusted-logo"><img src="https://www.alcossebrehotel.com/wp-content/themes/alcossebrehotel/dist/assets/logos/logo-dark.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Hotel Alcossebre</strong><span>Castellón</span></li>
+        <li><div class="trusted-logo"><img src="https://profesional.webcampista.com/dir_foto/buscatucamping/10510/logotipo.jpg?v=1786996642" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><strong>Camping Somo Parque</strong><span>Cantabria</span></li>
+      </ul>
     </section>
   </main>
   <footer class="site-footer">
