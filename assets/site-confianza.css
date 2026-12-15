@@ -6,3 +6,8 @@
 .trusted-grid strong{line-height:1.35}.trusted-grid span{font-size:.875rem;opacity:.8}
 .contact-layout{grid-template-columns:1fr 1.5fr}
 @media(max-width:700px){.contact-layout{grid-template-columns:1fr}.trusted-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,148px),1fr));gap:12px}.trusted-grid li{padding:14px 8px}}
+
+.trusted-logo-sol{background:#fff;color:#000}
+.trusted-logo-sol img{filter:brightness(0)}
+.trusted-logo-sol [hidden]{display:none!important}
+.trusted-logo-sol strong{color:#000;font-size:1rem;text-align:center}
